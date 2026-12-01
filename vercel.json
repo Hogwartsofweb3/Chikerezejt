@@ -1,0 +1,11 @@
+{
+  "headers": [
+    {
+      "source": "/Timothy_John_Chikereze_CV.pdf",
+      "headers": [
+        { "key": "Content-Type", "value": "application/pdf" },
+        { "key": "Content-Disposition", "value": "inline; filename=\"Timothy_John_Chikereze_CV.pdf\"" }
+      ]
+    }
+  ]
+}

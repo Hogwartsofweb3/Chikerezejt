@@ -87,7 +87,7 @@ export const ContactSection: React.FC = () => {
               <div className="flex items-start gap-3">
                 <MapPin size={16} className="mt-0.5 shrink-0" style={{ color: '#147D86' }} aria-hidden="true" />
                 <div>
-                  <p className="text-sm" style={{ color: '#465466' }}>Owerri, Imo State, Nigeria</p>
+                  <p className="text-sm" style={{ color: '#465466' }}>Nigeria</p>
                   <p className="text-xs" style={{ color: '#465466' }}>WAT / GMT+1</p>
                 </div>
               </div>

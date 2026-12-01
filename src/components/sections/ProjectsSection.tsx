@@ -30,7 +30,7 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({ onSelectProjec
   });
 
   return (
-    <section id="projects" className="py-20" style={{ backgroundColor: '#F7F8F5' }}>
+    <section id="projects" className="pt-10 pb-20 sm:pt-12" style={{ backgroundColor: '#F7F8F5' }}>
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 
         {/* Heading */}

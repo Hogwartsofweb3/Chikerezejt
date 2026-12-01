@@ -8,7 +8,7 @@ export const Footer: React.FC = () => (
         <div>
           <div className="font-semibold text-sm">Timothy Chikereze John</div>
           <div style={{ color: 'rgba(247,248,245,0.6)' }} className="text-xs mt-0.5">
-            Data Analyst · Business Analyst · Owerri, Nigeria
+            Data Analyst · Business Analyst · Nigeria
           </div>
         </div>
 
