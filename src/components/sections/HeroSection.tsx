@@ -27,11 +27,11 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onViewProjects }) => {
         aria-hidden="true"
       />
 
-      <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 pb-10 sm:pt-28 sm:pb-12 w-full">
-        <div className="flex flex-row items-center justify-between gap-4 sm:gap-8 lg:gap-12">
+      <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 pb-12 sm:pt-28 sm:pb-14 w-full">
+        <div className="flex flex-row items-center justify-between gap-6 sm:gap-10 lg:gap-16">
 
           {/* Left — Text */}
-          <div className="flex-1 min-w-0 flex flex-col gap-4 sm:gap-5">
+          <div className="flex-1 min-w-0 max-w-xl flex flex-col gap-5 sm:gap-6">
             {/* Status badge */}
             <div className="inline-flex items-center gap-2 self-start">
               <span
@@ -53,7 +53,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onViewProjects }) => {
 
             {/* Headline */}
             <h1
-              className="text-2xl sm:text-4xl lg:text-5xl font-bold leading-tight tracking-tight"
+              className="text-2xl sm:text-4xl lg:text-5xl font-bold leading-[1.2]"
               style={{ color: '#142B4A' }}
             >
               Turning Data into Insights for Better Business Decisions.
@@ -76,7 +76,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onViewProjects }) => {
             </div>
 
             {/* CTAs */}
-            <div className="flex flex-wrap gap-2.5 sm:gap-3 pt-1">
+            <div className="flex flex-wrap gap-3 pt-2">
               <button
                 onClick={onViewProjects}
                 className="flex items-center gap-2 px-4 sm:px-6 py-2.5 sm:py-3 rounded-xl font-semibold text-xs sm:text-sm transition-all hover:opacity-90 hover:scale-[1.02] active:scale-[0.98]"
